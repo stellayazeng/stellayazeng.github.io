@@ -44,6 +44,6 @@ I am currently a Ph.D. student in the Department of Statistics and Data Science 
 <span class='anchor' id='contact'></span>
 
 # Contact
-- **Email:** xyzeng[at]link.cuhk.edu.hk
+- **Email:** xyzeng@link.cuhk.edu.hk
 - **Address:** G26, Lady Shaw Building, CUHK
 - **Phone:** 3943 8528
