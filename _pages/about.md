@@ -20,16 +20,6 @@ redirect_from:
 # About Me
 I am currently a Ph.D. student in the Department of Statistics and Data Science at The Chinese University of Hong Kong (CUHK), working under the supervision of Prof. Fan Xiaodan. Prior to my doctoral studies, I received my Master of Science in Data Science and Machine Learning from the National University of Singapore (NUS), and my Bachelor of Science with First Class Honours in Statistics from CUHK. My research interests broadly encompass statistical machine learning and bioinformatics.
 
-<span class='anchor' id='honors-and-awards'></span>
-
-# Honors and Awards
-- Hong Kong PhD Fellowship Scheme 2026/27
-- CUHK Vice-Chancellor’s PhD Scholarship
-- Dean’s List, CUHK
-- Department of Statistics Scholarship, CUHK
-- Morningside College Master's List, CUHK
-- Morningside College Scholarship, CUHK
-
 <span class='anchor' id='education'></span>
 
 # Education
