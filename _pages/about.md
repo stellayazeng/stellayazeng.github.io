@@ -27,9 +27,6 @@ I am currently a Ph.D. student in the Department of Statistics and Data Science 
 - *2025.08 - 2026.07*, Master of Science in Data Science and Machine Learning, National University of Singapore, Singapore. 
 - *2021.09 - 2025.07*, Bachelor of Science in Statistics (First Class Honours), The Chinese University of Hong Kong, Hong Kong.
 
-<span class='anchor' id='teaching'></span>
-
-# Teaching
 
 <span class='anchor' id='contact'></span>
 
